@@ -78,6 +78,8 @@ Further, utilizing the email option you shall be able to directly mail the corre
 
 This is a unique feature of Mural, let’s take an example of the significant use of this option: The organization has made four decisions or created four designs and it requires the employee preference in this scenario. It’s hard to call on each employee and ask of their choice, moreover, in a few situations, employees need to be discreet. Murals’ voting aims in facilitating such conditions.
 
+![vote](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-05-03%20220233.png)
+
 The voting icon is available on the right side of the title bar. Selecting the icon brings a drop-down menu. The four options directly convey their functions required in a voting session.
 
 “Start voting session” – brings a dialog box through which the voting session can be named, a number of votes for each person can be allotted, assigning manipulators, selecting the required objects and area to vote.
