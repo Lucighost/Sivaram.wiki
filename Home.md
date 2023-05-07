@@ -23,6 +23,7 @@ Following the introduction, the documentation describes the features available i
 The left side menu bar of Mural holds all the frequently required features of a meeting.
 
 • The very first icon on the menu is **Sticky Notes**, which is widely used for writing short notes. (Shortcut - Just a double click on the screen to pop up a sticky note)
+
 • **Text icon **is in the order that allows writing textual words
 • **Shapes and Connectors** is the third icon, this feature aids in creating shapes and connectors for establishing a link or chain process
 • Followed by Shapes and Connectors is the **Pencil icon** used for drawing sketches
