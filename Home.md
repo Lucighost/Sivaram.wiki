@@ -1,0 +1,5 @@
+Introduction:
+The WFH culture has directed white-collar workers to adapt to various changes in the current days. One significant change all the organizations witnessed in their work culture was online meetings. The teams’ meetings brought the employees partially together. The term partially was described with consciousness since it shall be exaggerated to claim that these online meetings have entirely replaced the need of live meetings for an organization. Because despite the technological initiatives live meetings are always a step higher than online meetups.
+
+Online meetings probably have all the required facilities to organize a meeting, however, there are a few elements that are absent. A vital element missing in this internet discussion is the “White Board”, whenever we hear the word meeting the whiteboard remains to be the first picture that appears in our mind. Describing the concept, registering the insights, creating a flow chart or sketch and above all holding the employee’s attention are the substantial features of a whiteboard.
+
