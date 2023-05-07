@@ -60,6 +60,8 @@ E.g. A folder can be created which contains the design overview, chronological s
 
 For establishing online collaboration, inviting the team is the initial step. Find the share icon in the right side of the title bar.
 
+![Collab](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-04-29%20190800.png)
+
 Selecting the share option will bring a popup window, which allows you to share the existing mural link.
 
 Sharing the URL arrives with three essential options.  They are
