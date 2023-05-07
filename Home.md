@@ -42,6 +42,8 @@ The left side menu bar of Mural holds all the frequently required features of a 
 
 • **Frames** - Creating diverse frames is the essence of this feature
 
+![Frames](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-04-22%20125950.png)
+
 • **Tables** – With the help of this feature it is easy to create tables similar to the ones in the Excel application
 
 • **Content Library** – This is a unique feature of Mural. The content library allows for saving diversified content like images, frames, mind maps, process diagrams, etc.
