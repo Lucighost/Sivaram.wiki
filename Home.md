@@ -84,7 +84,7 @@ This is a unique feature of Mural, let’s take an example of the significant us
 
 The voting icon is available on the right side of the title bar. Selecting the icon brings a drop-down menu. The four options directly convey their functions required in a voting session.
 
-![vote3](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-05-03%20221732.png)
+![vote3](https://github.com/Lucighost/Sivaram/blob/main/vote.png)
 
 “Start voting session” – brings a dialog box through which the voting session can be named, a number of votes for each person can be allotted, assigning manipulators, selecting the required objects and area to vote.
 
