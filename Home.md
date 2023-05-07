@@ -98,6 +98,8 @@ In addition to all the attributes possessed by an application, the substantial r
 
 The Mural application handles it explicitly.
 
+![download](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-05-06%20221453.png)
+
 Selecting the download option in the left-hand side of the title bar brings a set of options. You shall download the content in three styles. To download 
 
 * The whole content               -    **All Content**
