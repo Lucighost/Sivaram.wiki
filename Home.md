@@ -90,6 +90,8 @@ The voting icon is available on the right side of the title bar. Selecting the i
 
 P.S. - The voting option lends you the significant feature of keeping the voters’ names or identities anonymous.
 
+![anony](https://github.com/Lucighost/Sivaram/blob/main/anonymus.png)
+
 **Downloading the content:**
 
 In addition to all the attributes possessed by an application, the substantial requirement mostly resides in downloading the content effectively.
