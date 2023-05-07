@@ -54,6 +54,8 @@ E.g. A folder can be created which contains the design overview, chronological s
 
 • **Import Files** – Imports files from various applications directly.
 
+![Import](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-04-25%20214052.png)
+
 ## Online Collaboration:
 
 For establishing online collaboration, inviting the team is the initial step. Find the share icon in the right side of the title bar.
