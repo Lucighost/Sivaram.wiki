@@ -50,6 +50,8 @@ The left side menu bar of Mural holds all the frequently required features of a 
 
 E.g. A folder can be created which contains the design overview, chronological sequence of the process, front end and back end, etc. Once creating this folder it can be named and saved in this library, the specific content can be pulled anytime when required. Thus Mural aids in avoiding the time consumption of uploading it each time.
 
+![Content library](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-04-25%20214022.png)
+
 • **Import Files** – Imports files from various applications directly.
 
 ## Online Collaboration:
