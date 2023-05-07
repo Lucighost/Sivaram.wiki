@@ -24,15 +24,26 @@ The left side menu bar of Mural holds all the frequently required features of a 
 
 • The very first icon on the menu is **Sticky Notes**, which is widely used for writing short notes. (Shortcut - Just a double click on the screen to pop up a sticky note)
 
-• **Text icon **is in the order that allows writing textual words
+![Sticky](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-04-22%20114601.png) 
+
+• **Text icon** feature allows writing textual words
+
 • **Shapes and Connectors** is the third icon, this feature aids in creating shapes and connectors for establishing a link or chain process
+
 • Followed by Shapes and Connectors is the **Pencil icon** used for drawing sketches
+
 • **Icons** - This feature allows you to create various icons, for example, while sketching a mobile app. This feature would be so useful for creating tabs and icons
+
 • **Images** - Utilizing this feature it is possible to import images gifs and so on
+
 • **Frames** - Creating diverse frames is the essence of this feature
+
 • **Tables** – With the help of this feature it is easy to create tables similar to the ones in the Excel application
+
 • **Content Library** – This is a unique feature of Mural. The content library allows for saving diversified content like images, frames, mind maps, process diagrams, etc.
+
 E.g. A folder can be created which contains the design overview, chronological sequence of the process, front end and back end, etc. Once creating this folder it can be named and saved in this library, the specific content can be pulled anytime when required. Thus Mural aids in avoiding the time consumption of uploading it each time.
+
 • **Import Files** – Imports files from various applications directly.
 
 ## Online Collaboration:
