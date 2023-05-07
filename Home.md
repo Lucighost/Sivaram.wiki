@@ -36,6 +36,8 @@ The left side menu bar of Mural holds all the frequently required features of a 
 
 • **Icons** - This feature allows you to create various icons, for example, while sketching a mobile app. This feature would be so useful for creating tabs and icons
 
+![Icons](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-04-22%20121803.png)
+
 • **Images** - Utilizing this feature it is possible to import images gifs and so on
 
 • **Frames** - Creating diverse frames is the essence of this feature
