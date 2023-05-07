@@ -30,6 +30,8 @@ The left side menu bar of Mural holds all the frequently required features of a 
 
 • **Shapes and Connectors** is the third icon, this feature aids in creating shapes and connectors for establishing a link or chain process
 
+![Connector](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-04-22%20120142.png)
+
 • Followed by Shapes and Connectors is the **Pencil icon** used for drawing sketches
 
 • **Icons** - This feature allows you to create various icons, for example, while sketching a mobile app. This feature would be so useful for creating tabs and icons
