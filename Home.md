@@ -108,5 +108,12 @@ Selecting the download option in the left-hand side of the title bar brings a se
 
 The third option is a distinctive one, to use the feature you need to have tagged a specific section design. Just select the appropriate design or section, right-clicking will provide the required option to add it to the outline.
 
+![outline](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-05-06%20223640.png)
+
 You shall be able to name the design and download it solely. ‘Save to content library’ will save the design in default to the application itself, which can be retrieved and used whenever required.
 
+Reference:
+
+For a video representation of how to access the significant features of the Mural app, you may reach the below URL created by the application support team.
+
+https://www.youtube.com/watch?v=yQ8AjY-npOQ&t=9s
