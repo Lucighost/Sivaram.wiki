@@ -6,9 +6,11 @@ Online meetings probably have all the required facilities to organize a meeting,
 
 Contents of the documentation: (Find your need by selecting the link)
 
-* Icons and their function
-* Online Collaboration
-* Downloading the content
+* [Icons and their function](#Icons-and-their-function)
+* [Online Collaboration](#Online-Collaboration)
+* [Handling the voting feature](#Handling-the-voting-feature)
+* [Downloading the content](#Downloading-the-content)
+* [Reference](#Reference)
 
 # What is Mural?
 
@@ -74,7 +76,7 @@ Further, utilizing the email option you shall be able to directly mail the corre
 
 ![Collab1](https://github.com/Lucighost/Sivaram/blob/main/Screenshot%202023-05-03%20213311.png)
 
-**Handling the voting feature:**
+## Handling the voting feature:
 
 This is a unique feature of Mural, let’s take an example of the significant use of this option: The organization has made four decisions or created four designs and it requires the employee preference in this scenario. It’s hard to call on each employee and ask of their choice, moreover, in a few situations, employees need to be discreet. Murals’ voting aims in facilitating such conditions.
 
@@ -92,7 +94,7 @@ P.S. - The voting option lends you the significant feature of keeping the voters
 
 ![anony](https://github.com/Lucighost/Sivaram/blob/main/anonymus.png)
 
-**Downloading the content:**
+## Downloading the content:
 
 In addition to all the attributes possessed by an application, the substantial requirement mostly resides in downloading the content effectively.
 
