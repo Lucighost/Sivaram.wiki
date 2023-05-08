@@ -112,7 +112,7 @@ The third option is a distinctive one, to use the feature you need to have tagge
 
 You shall be able to name the design and download it solely. ‘Save to content library’ will save the design in default to the application itself, which can be retrieved and used whenever required.
 
-Reference:
+## Reference:
 
 For a video representation of how to access the significant features of the Mural app, you may reach the below URL created by the application support team.
 
